@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Introduction to Python Programming",
+    "content": "Python is a high-level programming language known for its simplicity and readability. It's widely used in web development, data science, and automation.",
+    "content_type": "tutorial"
+  },
+  {
+    "title": "Latest Technology News",
+    "content": "The tech industry is rapidly evolving with new advancements in artificial intelligence and machine learning. Companies are investing heavily in these technologies.",
+    "content_type": "news"
+  },
+  {
+    "title": "Web Development Best Practices",
+    "content": "Modern web development requires understanding of multiple technologies including HTML, CSS, JavaScript, and various frameworks like React and Vue.",
+    "content_type": "article"
+  },
+  {
+    "title": "My Journey with Docker",
+    "content": "Docker has revolutionized the way we deploy applications. Containerization makes it easy to maintain consistent environments across development and production.",
+    "content_type": "blog"
+  },
+  {
+    "title": "Data Analysis with Pandas",
+    "content": "Pandas is a powerful Python library for data manipulation and analysis. It provides data structures and operations for manipulating numerical tables and time series.",
+    "content_type": "tutorial"
+  }
+]

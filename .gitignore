@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+.venv/
+
+# Docker
+docker-compose.override.yml
+opensearch-data/
+
+# IDE
+.idea/
+
+# Environment variables
+.env
